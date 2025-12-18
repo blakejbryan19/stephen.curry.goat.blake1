@@ -1,0 +1,47 @@
+body{
+    font-family: 'Times New Roman';
+    margin: 0;
+    padding: 0;
+    background-color: beige;
+    padding-bottom: 70px;
+    
+
+}
+
+nav{
+    text-align: center;
+    padding: 10px;
+}  
+header{
+    background-color: darkblue;
+    padding: 15px;
+    text-align: center;
+    font-size: 40px;
+    color: beige;
+}
+
+h2{
+    text-align: center;
+    color: darkblue;
+    font-size: 30px;
+}
+img{
+    display: block;
+    margin: 80px auto 20px auto;
+    max-width: 500px;
+    height: auto;
+    
+}      
+footer {
+    background-color: darkblue;
+    text-align: center;
+    padding: 8px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;   
+    color: beige;
+    padding-top: 10px;
+    
+  
+}
